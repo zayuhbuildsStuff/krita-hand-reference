@@ -1,29 +1,30 @@
-# Hand Reference for Krita
+# Hand Reference: a 3D hand pose plugin for Krita
 
-A 3D hand you can pose, light and put right on your canvas to draw over. Free and open source.
+Drawing hands is hard. This free, open source Krita plugin gives you a 3D hand model that you can pose, light and put
+right on your canvas to draw over. No separate app needed.
 
-![Hand Reference in Krita, with a hand being edited on the canvas](images/krita.png)
+![The Hand Reference plugin in Krita, with a 3D hand model being posed on the canvas](images/krita.png)
 
 **[Download hand-reference.zip](../../releases/latest/download/hand-reference.zip)** (10 MB, for Krita 5.3 and 6)
 
 ## What it does
 
 - **12 ready-made poses.** Bend any finger further, and save your own poses.
-- **Edit it on the canvas.** Move, resize, tilt and turn the hand right on your drawing, and drag the light around it.
+- **Edit it on the canvas.** Get the angle and foreshortening you need: move, resize, tilt and turn the hand right on your drawing, and drag the light around it.
 - **Come back to it later.** A hand stays editable, also after you save and reopen the .kra file.
 - **Pose with your webcam.** Hold up your own hand and the 3D hand copies it.
 - **Left and right hands**, from any side, with different skin tones.
 - **Made for drawing over.** The hand comes in faded, with an empty layer above it.
 
-![Moving, tilting, turning and lighting a hand on the canvas](images/on-canvas.gif)
+![Moving, tilting, turning and lighting a 3D hand pose on the Krita canvas](images/on-canvas.gif)
 
 Pick the look that helps you most: soft shading, 2 tones, 3 tones, only lines, or simple shapes.
 
-![The same hand in five styles](images/styles.png)
+![The same hand reference in five styles: soft shading, 2 tones, 3 tones, line art and simple shapes](images/styles.png)
 
-![The Pose, Fingers and Style tabs](images/panel.png)
+![The ready-made hand poses, the finger sliders and the drawing styles in the panel](images/panel.png)
 
-## Install
+## How to install it in Krita
 
 1. Download [hand-reference.zip](../../releases/latest/download/hand-reference.zip). Don't unpack it.
 2. In Krita, choose **Tools > Scripts > Import Python Plugin from File...** and pick the zip.
@@ -32,7 +33,7 @@ Pick the look that helps you most: soft shading, 2 tones, 3 tones, only lines, o
 
 To update, do the same with the newer zip. Your saved poses stay.
 
-## Quick start
+## How to use it as a drawing reference
 
 1. Click a pose, then drag the hand to turn it.
 2. Press **Add to canvas** and draw on the layer called **Draw here**.
