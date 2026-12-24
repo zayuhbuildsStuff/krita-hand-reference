@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Hand Reference camera</title>
+<meta name="color-scheme" content="only dark">
+<meta name="viewport" content="width=device-width">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="page.css">
+<main>
+  <div id="picture">
+    <video id="video" muted playsinline></video>
+    <canvas id="drawing"></canvas>
+    <p id="count" hidden></p>
+    <div id="note"><p id="noteText">Starting the camera</p><button id="retry" hidden>Try again</button></div>
+  </div>
+  <footer>
+    <div id="words"><p id="status" role="status">Starting</p><p id="promise">The video stays on this computer</p></div>
+    <select id="cameras" aria-label="Camera" hidden></select>
+    <button id="save" disabled>Save pose</button>
+  </footer>
+</main>
+<script type="module" src="page.js"></script>
+</html>

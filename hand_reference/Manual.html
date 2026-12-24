@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Hand Reference</title></head>
+<body>
+<h1>Hand Reference</h1>
+<p>A 3D hand you can pose, light and put on your canvas to draw over.
+Open it with <b>Settings &gt; Dockers &gt; Hand Reference</b>.</p>
+<p>Version 1.0.0, for Krita 5.3 and 6.</p>
+
+<h2>Quick start</h2>
+<ol>
+<li>Click a pose.</li>
+<li>Drag the hand to turn it, or use Palm, Back, Side and Front.</li>
+<li>Press <b>Add to canvas</b>. The hand comes in faded, with an empty layer above it to draw on.</li>
+</ol>
+
+<h2>Change a hand that is already on the canvas</h2>
+<ol>
+<li>Press <b>Edit hand</b>. With more than one hand, pick which one, or click its layer first.</li>
+<li>Change anything: pose, fingers, angle, light or style. The canvas follows along.</li>
+<li>Press <b>Done</b> to keep it, or <b>Cancel</b> to put the old hand back.</li>
+</ol>
+<p>This also works after you save and reopen the file as .kra. If you turned the hand with Krita's Transform
+tool, or painted on its own layers, that is lost when you change it. Your drawing on other layers is never touched.</p>
+
+<h3>Right on the canvas</h3>
+<p>While you edit a hand, it has a frame around it:</p>
+<ul>
+<li><b>Move</b>: drag the hand.</li>
+<li><b>Resize</b>: drag a corner.</li>
+<li><b>Tilt</b>: drag the round arrow. Hold Shift for steps of 15 degrees.</li>
+<li><b>Light</b>: drag the yellow dot on the light ball. Double-click the ball to put the light back.</li>
+<li><b>Turn</b>: drag the turn ball to see the hand from another side. Double-click it to see the palm.</li>
+<li>The cross puts the old hand back. The check mark keeps your changes.</li>
+</ul>
+<p>Tools in your way? Drag the three dots above the balls. The mouse wheel, the middle mouse button and Space
+still move the canvas. You can draw outside the frame, but inside it your pen moves the hand. The frame is never
+part of your picture.</p>
+
+<h2>Pose with your webcam</h2>
+<ol>
+<li>Press <b>Pose with your webcam</b> on the Pose tab. A small camera window opens in your browser.</li>
+<li>Allow the camera there, and show one hand. The 3D hand copies it.</li>
+<li>Press <b>Save pose</b>, in the panel or in the camera window, and hold still until it has counted down.
+The pose joins your other poses. You can save as many as you like.</li>
+<li>Press <b>Done</b>. The camera goes off and your last saved pose is ready to add to the canvas.</li>
+</ol>
+<ul>
+<li><b>Angle</b>: <b>Follow</b> turns the 3D hand with yours. <b>Keep</b> only copies the fingers, so you can turn the hand
+by dragging.</li>
+<li><b>Timer</b>: how long you have to get your hand ready.</li>
+<li>Wrong hand? Press <b>Left</b> or <b>Right</b> on the picture.</li>
+<li>It works best with good light, the whole hand in view, and the fingers not hidden behind each other. Fix small
+things afterward on the Fingers tab.</li>
+<li>To change a hand on the canvas this way, press <b>Edit hand</b> first.</li>
+</ul>
+<p>The video never leaves your computer and is not saved. Hand tracking is done by
+Google's MediaPipe, which is part of this plugin and works without internet. The plugin blocks the usage reports
+that MediaPipe normally sends to Google.</p>
+
+<h2>On the picture</h2>
+<ul>
+<li><b>Left / Right</b> picks which hand you see.</li>
+<li><b>Light</b>: drag the yellow dot to move the light. Double-click to put it back.</li>
+<li><b>Click a finger</b> to bend it. Then drag it to where you want it.</li>
+<li><b>Right-drag</b> tilts the hand. The <b>mouse wheel</b> zooms the picture only.</li>
+</ul>
+
+<h2>Tabs</h2>
+<ul>
+<li><b>Pose</b>: ready-made poses. <b>Save pose</b> keeps your own. Point at a saved pose and click its x to remove it.</li>
+<li><b>Fingers</b>: bend one finger at a time. <b>Reset fingers</b> goes back to the pose you picked.</li>
+<li><b>Style</b>: soft shading, 2 or 3 flat tones, or lines only. <b>Simple shapes</b> shows the hand as
+blocks and tubes. <b>Perspective</b> makes near parts look bigger.</li>
+</ul>
+
+<h2>The arrow on Add to canvas</h2>
+<p>Choose the size, and if you want the hand faded, on separate layers, or with an empty layer to draw on.</p>
+
+<h2>Licence</h2>
+<p>Hand Reference is free software under the GNU General Public License, version 3 or later. The hand model is by
+Amazon (MIT licence). The hand tracking is MediaPipe by Google (Apache licence 2.0). Their licences are in the
+plugin's folder. What you draw is yours.</p>
+</body>
+</html>

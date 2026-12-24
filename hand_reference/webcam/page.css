@@ -1,0 +1,25 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* The page is dark already. Without this, some browsers repaint it in their own dark colors. */
+:root { color-scheme: only dark; }
+* { box-sizing: border-box; margin: 0; }
+body { background: #3c3b39; color: #f1efeb; font: 15px/1.4 system-ui, sans-serif; }
+main { display: flex; flex-direction: column; height: 100vh; }
+#picture { position: relative; flex: 1; min-height: 0; background: radial-gradient(circle at 50% 42%, #928e86, #686560); }
+video, canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+#count { position: absolute; top: 12px; left: 12px; width: 84px; height: 84px; border-radius: 50%; display: grid;
+  place-items: center; background: #ffcd46; color: #2b2208; font-size: 46px; font-weight: 700; line-height: 1; }
+#note { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 16px; padding: 24px; text-align: center; background: #1c1b19d0; font-size: 17px; }
+#note p { max-width: 32ch; }
+[hidden] { display: none !important; }
+footer { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 12px; }
+#words { flex: 1; min-width: 0; }
+#promise { color: #bdb8af; font-size: 13px; }
+button, select { height: 36px; padding: 0 16px; border: 0; border-radius: 6px; background: #57544f; color: inherit;
+  font: inherit; }
+select { max-width: 150px; padding: 0 8px; }
+button { white-space: nowrap; cursor: pointer; }
+#save, #retry { background: #ffcd46; color: #2b2208; font-weight: 600; }
+button:hover { filter: brightness(1.08); }
+#save:disabled { background: #4b4946; color: #a5a19a; filter: none; cursor: default; }
+:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }

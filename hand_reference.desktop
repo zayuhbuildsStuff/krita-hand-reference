@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=hand_reference
+X-Python-2-Compatible=false
+X-Krita-Manual=Manual.html
+Name=Hand Reference
+Comment=A 3D hand you can pose, light and place on the canvas to draw over.

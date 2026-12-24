@@ -1,0 +1,10 @@
+name: Idea
+description: Something that would make Hand Reference more useful
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you?
+    validations:
+      required: true
