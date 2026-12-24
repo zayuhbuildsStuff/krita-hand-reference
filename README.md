@@ -3,7 +3,7 @@
 Drawing hands is hard. This free, open source Krita plugin gives you a 3D hand model that you can pose, light and put
 right on your canvas to draw over. No separate app needed.
 
-![The Hand Reference plugin in Krita, with a 3D hand model being posed on the canvas](images/krita.png)
+[![Watch the video: Hand Reference, a free 3D hand pose plugin for Krita](images/video.png)](images/hand-reference.mp4)
 
 **[Download hand-reference.zip](../../releases/latest/download/hand-reference.zip)** (10 MB, for Krita 5.3 and 6)
 
@@ -34,6 +34,8 @@ Pick the look that helps you most: soft shading, 2 tones, 3 tones, only lines, o
 To update, do the same with the newer zip. Your saved poses stay.
 
 ## How to use it as a drawing reference
+
+![The Hand Reference plugin in Krita, with a 3D hand model being posed on the canvas](images/krita.png)
 
 1. Click a pose, then drag the hand to turn it.
 2. Press **Add to canvas** and draw on the layer called **Draw here**.
@@ -70,6 +72,8 @@ It includes work by others:
 - The hand model is the generic hand from WebXR Input Profiles, by Amazon
   ([MIT licence](hand_reference/LICENSE-hand-model.md)).
 - The hand tracking is MediaPipe, by Google ([Apache licence 2.0](hand_reference/webcam/LICENSE-mediapipe.txt)).
+
+The music and some sounds in the video come from [Mixkit](https://mixkit.co/license/). The licence above does not cover them.
 
 This is a community plugin. It is not made by the Krita team.
 
