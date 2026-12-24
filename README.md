@@ -3,7 +3,7 @@
 Drawing hands is hard. This free, open source Krita plugin gives you a 3D hand model that you can pose, light and put
 right on your canvas to draw over. No separate app needed.
 
-[![Watch the video: Hand Reference, a free 3D hand pose plugin for Krita](images/video.png)](images/hand-reference.mp4)
+[![Watch the video: Hand Reference, a free 3D hand pose plugin for Krita](images/video.png)](../../raw/master/images/hand-reference.mp4)
 
 **[Download hand-reference.zip](../../releases/latest/download/hand-reference.zip)** (10 MB, for Krita 5.3 and 6)
 
